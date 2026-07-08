@@ -1,0 +1,8 @@
+{
+  "name": "Flutter Expense Tracker Developer Hub",
+  "description": "An interactive Material 3 Expense Tracker simulator running a high-fidelity mobile preview, coupled with a complete, production-ready Flutter and Firebase Clean Architecture source code explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
